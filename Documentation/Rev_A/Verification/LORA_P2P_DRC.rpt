@@ -1,0 +1,41 @@
+** Drc report for LORA_P2P.kicad_pcb **
+** Created on 2026-12-20T17:02:56 **
+** Report includes: Errors, Warnings **
+
+** Found 5 DRC violations **
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(183.0000 mm, 90.0000 mm): Via [/SCHEMA_PRINCIPAL/STM8S003F3/SWIM] on L1 (Top) - L2 (Bottom)
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(190.0000 mm, 89.0000 mm): Via [/SCHEMA_PRINCIPAL/STM8S003F3/UART1_TX] on L1 (Top) - L2 (Bottom)
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; warning
+    @(181.0600 mm, 63.2650 mm): Rectangle of J4 on F.Mask
+    @(182.0000 mm, 63.8000 mm): Pad 1 [/SCHEMA_PRINCIPAL/Module_radio/RF_ANT] of J4 on L1 (Top)
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; warning
+    @(181.0600 mm, 63.2650 mm): Rectangle of J4 on F.Mask
+    @(182.0000 mm, 63.8000 mm): Pad 1 [/SCHEMA_PRINCIPAL/Module_radio/RF_ANT] of J4 on L1 (Top)
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; warning
+    @(181.0600 mm, 63.2650 mm): Rectangle of J4 on F.Mask
+    @(182.0000 mm, 63.8000 mm): Pad 1 [/SCHEMA_PRINCIPAL/Module_radio/RF_ANT] of J4 on L1 (Top)
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Silkscreen clearance
+    - Silkscreen clipped by solder mask
+    - PTH inside courtyard
+    - NPTH inside courtyard
+    - Footprint component type doesn't match footprint pads
+    - Footprint not found in libraries
+
+** End of Report **
